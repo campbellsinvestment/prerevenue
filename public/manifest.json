@@ -1,7 +1,7 @@
 {
-  "name": "Pre-Revenue - Startup Evaluation Tool",
-  "short_name": "Pre-Revenue",
-  "description": "Free pre-revenue startup evaluation tool powered by Little Exits marketplace data",
+  "name": "Prerevenue",
+  "short_name": "Prerevenue",
+  "description": "See what similar Little Exits projects sold for, then list yours.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#111827",

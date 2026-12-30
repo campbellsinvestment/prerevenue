@@ -7,7 +7,7 @@ export default function MyApp({ Component, pageProps }) {
   return (
     <>
       <Head>
-        <title>Pre-Revenue Startups: Forecast the success potential of pre-revenue startups for sale using AI.</title>
+        <title>What could this project sell for? | Prerevenue</title>
       </Head>
       <Script
         src="https://www.googletagmanager.com/gtag/js?id=AW-11236640053"

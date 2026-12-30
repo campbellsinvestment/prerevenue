@@ -8,9 +8,9 @@ class MyDocument extends Document {
         <link rel='icon' href='/Little Exits Icon Dark.png' />
         <meta
           name="description"
-          content="Free pre-revenue startup evaluation tool. Get instant AI-powered analysis and valuation based on real marketplace data from 200+ successful exits. Analyze your startup with just a tagline and basic metrics."
+          content="See what similar Little Exits projects sold for, then list yours."
         />
-        <meta name="keywords" content="startup evaluation, pre-revenue valuation, startup analysis, Little Exits, startup scoring, business valuation, startup assessment, AI startup analysis, startup metrics, startup success score" />
+        <meta name="keywords" content="pre-revenue valuation, startup sale price, Little Exits, similar sales, list a project" />
         <meta name="author" content="Little Exits" />
         <meta name="robots" content="index, follow" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -19,10 +19,10 @@ class MyDocument extends Document {
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://prerevenue.io/" />
         <meta property="og:site_name" content="Pre-Revenue" />
-        <meta property="og:title" content="Pre-Revenue | Free Startup Evaluation Tool" />
+        <meta property="og:title" content="What could this project sell for? | Prerevenue" />
         <meta
           property="og:description"
-          content="Free pre-revenue startup evaluation tool. Get instant AI-powered analysis and valuation based on real marketplace data from 200+ successful exits."
+          content="See what similar Little Exits projects sold for, then list yours."
         />
         <meta property="og:image" content="https://prerevenue.io/og-image.png" />
         <meta property="og:image:width" content="1200" />
@@ -31,10 +31,10 @@ class MyDocument extends Document {
         {/* Twitter */}
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:url" content="https://prerevenue.io/" />
-        <meta name="twitter:title" content="Pre-Revenue | Free Startup Evaluation Tool" />
+        <meta name="twitter:title" content="What could this project sell for? | Prerevenue" />
         <meta
           name="twitter:description"
-          content="Free pre-revenue startup evaluation tool. Get instant AI-powered analysis and valuation based on real marketplace data from 200+ successful exits."
+          content="See what similar Little Exits projects sold for, then list yours."
         />
         <meta name="twitter:image" content="https://prerevenue.io/og-image.png" />
         
@@ -53,7 +53,7 @@ class MyDocument extends Document {
               "@context": "https://schema.org",
               "@type": "WebApplication",
               "name": "Pre-Revenue",
-              "description": "Free pre-revenue startup evaluation tool powered by Little Exits marketplace data",
+              "description": "See what similar Little Exits projects sold for, then list yours.",
               "url": "https://prerevenue.io",
               "applicationCategory": "BusinessApplication",
               "operatingSystem": "Web",
@@ -68,11 +68,8 @@ class MyDocument extends Document {
                 "url": "https://littleexits.com"
               },
               "featureList": [
-                "AI-powered startup analysis",
-                "Pre-revenue valuation estimation",
-                "Market data insights",
-                "Success score calculation",
-                "Category performance analysis"
+                "Suggested asking price from similar sales",
+                "List the project on Little Exits"
               ]
             })
           }}
@@ -94,19 +91,19 @@ class MyDocument extends Document {
         
         <meta
           name="description"
-          content="Evaluate your pre-revenue startup with AI analysis based on Little Exits marketplace data from 200+ successful exits."
+          content="See what similar Little Exits projects sold for, then list yours."
         />
         <meta property="og:site_name" content="prerevenue.io" />
         <meta
           property="og:description"
-          content="Evaluate your pre-revenue startup with AI analysis based on Little Exits marketplace data from 200+ successful exits."
+          content="See what similar Little Exits projects sold for, then list yours."
         />
-        <meta property="og:title" content="Pre-Revenue Startup Evaluation Tool" />
+        <meta property="og:title" content="What could this project sell for? | Prerevenue" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Pre-Revenue Startup Evaluation Tool" />
+        <meta name="twitter:title" content="What could this project sell for? | Prerevenue" />
         <meta
           name="twitter:description"
-          content="Evaluate your pre-revenue startup with AI analysis based on Little Exits marketplace data from 200+ successful exits."
+          content="See what similar Little Exits projects sold for, then list yours."
         />
         <meta
           property="og:image"
